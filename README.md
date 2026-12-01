@@ -16,7 +16,7 @@
 
 ```typescript
 const joel = {
-  location: "Ghana 🇬🇭",
+  location: "Cloud, CA",
   role: "Web Developer & Data Analyst",
   focus: ["Frontend", "Data Analytics", "Full-stack Web", "UI/UX"],
 
@@ -63,7 +63,7 @@ Deepening fullstack workflows, component architecture, API design, and database 
 
 **Languages & Frontend**
 
-<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,html,css,tailwind,bootstrap,python&perline=10" />
+<img src="https://skillicons.dev/icons?i=js,ts,react,html,css,tailwind,bootstrap,python&perline=10" />
 
 **Backend, Data & Databases**
 
