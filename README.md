@@ -39,10 +39,10 @@ const joel = {
 <td width="50%" valign="top">
 
 **⚡ Modern Frontend & Interactive Web**<br>
-Building snappy, accessible, responsive user interfaces using modern JavaScript, React, and seamless UI transitions.
+ Building snappy, accessible, responsive user interfaces using modern JavaScript, React, and seamless UI transitions.
 <br><br>
 **📊 Data Analytics & Business Intelligence**<br>
-Transforming raw data into clear, actionable business stories using SQL, Power BI, and data visualization.
+ Transforming raw data into clear, actionable business stories using SQL, Power BI, and data visualization.
 
 </td>
 <td width="50%" valign="top">
